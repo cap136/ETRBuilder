@@ -7,7 +7,7 @@
 <title>ETR Builder · A (guided)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Lexend:wght@500;600;700&family=Lilita+One&family=Patrick+Hand&family=Nunito:wght@400;700;900&display=swap">
-<link rel="stylesheet" href="../shared/style.css">
+<link rel="stylesheet" href="../shared/style.css?v=fit1">
 <link rel="stylesheet" href="../shared/editor.css">
 <style>
 /* A: guided, one step at a time */
@@ -37,7 +37,11 @@
 .path b{display:block;font-family:var(--font-display);font-weight:600}
 .path small{color:var(--muted)}
 .areajump{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
-@media (max-width:860px){.layout{grid-template-columns:1fr}.rail{position:static;flex-direction:row;overflow-x:auto;gap:4px}.rail li{flex:0 0 auto}.rail .t small{display:none}.rail .t b{font-size:.8rem}.path{grid-template-columns:1fr 1fr}}
+.layout{grid-template-columns:clamp(200px,17vw,290px) minmax(0,1fr);gap:clamp(14px,2vw,32px)}
+.rail{max-height:calc(100vh - 24px);overflow-y:auto}
+.hero h1{font-size:clamp(1.3rem,1rem + 1.2vw,2.1rem)}
+@media (max-width:860px){.layout{grid-template-columns:1fr}.rail{position:sticky;top:0;z-index:5;background:var(--bg);padding:6px 0;max-height:none;flex-direction:row;overflow-x:auto;overflow-y:hidden;gap:4px;-webkit-overflow-scrolling:touch}.rail li{flex:0 0 auto}.rail .t small{display:none}.rail .t b{font-size:.8rem;white-space:nowrap}.path{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.hero{padding:16px}.panel{padding:12px;border-radius:12px}.path{grid-template-columns:1fr}.nav{flex-wrap:wrap}.nav .btn{flex:1 1 100%;white-space:normal}.rail button{padding:6px 8px}.rail .home button{margin-bottom:0}}
 </style>
 </head>
 <body>
